@@ -1,0 +1,10 @@
+import cv2
+import numpy as np
+
+img=cv2.imread("klon.jpg")
+img[300:500,100:500,0]=255
+img[60:130,210:390,2]=250
+cv2.imshow("ROBOT RESMİ",img)
+
+cv2.waitKey(0)
+cv2.destroyAllWindows()

@@ -1,0 +1,12 @@
+import cv2 
+import numpy as np
+
+resim=cv2.imread("siyah.jpeg")
+
+for i in range(100):
+    resim[70,i]=[150,150,0]
+
+
+cv2.imshow("Görüntümüz",resim)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
